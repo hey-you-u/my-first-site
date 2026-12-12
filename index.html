@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar">
+    <img src="images/Logo Image.png" alt="Logo" class="nav_img">
+    
+    <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <div class="nav_txt" id="navMenu">
+        <div class="dropdown">
+            <button type="button" class="dropdown-toggle">ABOUT&#9662;</button>
+            <div class="dropdown-menu">
+                <a href="#projects" data-open-tab="0">Floral Installations</a>
+                <a href="#projects" data-open-tab="1">Custom Bouquets</a>
+                <a href="#projects" data-open-tab="2">Event Styling</a>
+            </div>
+        </div>
+        <h3><a href="#gallery">GALLERY</a></h3>
+        <h3><a href="#contact">CONTACT</a></h3>
+    </div>
+
+</nav>
+    <section id="top" class="header">
+        <img class="logo_img" src="images/Logo Image.png">
+        <img class="header_img" src="images/Image1.png">
+    </section>
+
+    <section class="about" id="gallery">
+        <div class="ab_text">
+            <h3 class="add_text">
+                WHO WE ARE
+            </h3>
+            <h2>
+                We're Our Blooms® and we're here to help you find your floral story.
+            </h2>
+        </div>
+        <button>
+            ABOUT US
+        </button>
+        <div class="carousel-wrapper">
+            <button class="carousel-btn prev" id="prevBtn" aria-label="Назад">&#8592;</button>
+            <div class="carousel" id="carousel">
+                <img src="images/flower1.png" alt="Flower 1">
+                <img src="images/flower2.png" alt="Flower 2">
+                <img src="images/flower3.png" alt="Flower 3">
+                <img src="images/flower4.png" alt="Flower 4">
+                <img src="images/flower5.png" alt="Flower 5">
+            </div>
+            <button class="carousel-btn next" id="nextBtn" aria-label="Вперёд">&#8594;</button>
+        </div>
+
+    </section>
+    <section id="projects" class="projects">
+        <div class="pr_text">
+            <h1>
+                WHAT WE DO
+            </h1>
+            <p>
+                We bring a touch of that simple magic into your world.
+            </p>
+        </div>
+        <div class="pr_numb">
+            <div class="numb">
+                <h1 class="tab-num active" data-tab="0">1</h1>
+                <h1 class="tab-num" data-tab="1">2</h1>
+                <h1 class="tab-num" data-tab="2">3</h1>
+            </div>
+          
+            <div>
+                <div class="tab-card active">
+                    <img src="images/numb1.png">
+                    <div class="pr_text">
+                        <h2>
+                            FLORAL INSTALLATIONS
+                        </h2>
+                        <p>
+                            Living art for homes, businesses, and events.
+                        </p>
+                    </div>
+                </div>
+                <div class="tab-card">
+                    <img src="images/numb2.png">
+                    <div class="pr_text">
+                        <h2>
+                            NATIVE PLANT ARRANGEMENTS
+                        </h2>
+                        <p>
+                            Whether it’s a private retreat or a public space, we craft 
+                            floral experiences that bloom beyond expectations.
+                        </p>
+                    </div>
+                </div>
+                <div class="tab-card">
+                    <img src="images/numb3.png">
+                    <div class="pr_text">
+                        <h2>
+                            CUSTOM FLORAL CONCEPTS
+                        </h2>
+                        <p>
+                            Your vision, our blooms. We build arrangements that are both personal and exquisitely simple.
+                            Whether it’s a private retreat or a public space, we craft 
+                            floral experiences that bloom beyond expectations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faq">
+        <h1>FAQ</h1>
+
+        <details class="faq_item">
+            <summary class="faq_q">How fast do you deliver bouquets?</summary>
+            <p>
+                We deliver across the city within 60–90 minutes from the moment you place your order. You can also choose a convenient two-hour delivery window on a specific date so your flowers arrive right on time for the occasion.
+            </p>
+        </details>
+
+        <details class="faq_item">
+            <summary class="faq_q">Can I see a photo of the finished bouquet before delivery?</summary>
+            <p>
+                Yes, of course. As soon as our florist arranges your bouquet, we will send you a photo via WhatsApp or Telegram for approval. Our courier will only head out once you confirm you love it.
+            </p>
+        </details>
+
+        <details class="faq_item">
+            <summary class="faq_q">How can I make my flowers last longer in a vase?</summary>
+            <p>
+                Before placing the bouquet in cool water, trim the stems at a 45° angle with a sharp knife or shears. Change the water every 1–2 days and keep the vase away from heaters, drafts, and direct sunlight. We also include a free packet of flower food with every order.
+            </p>
+        </details>
+
+        <details class="faq_item">
+            <summary class="faq_q">Can I send a bouquet anonymously?</summary>
+            <p>
+                Yes, we guarantee complete confidentiality. The recipient will only see the flowers and the message on your gift card—your name and phone number will remain completely private.
+            </p>
+        </details>
+    </section>
+
+    <section id="contact" class="CTA">
+        <h3 class="add_text">
+            WORK WITH US
+        </h3>
+        <h2>
+            Discover how we can add a touch of natural beauty to your next event.
+        </h2>
+        <button>
+            ABOUT US
+        </button>
+    </section>
+    <section class="order">
+        <div class="order-text">
+            <h3 class="add_text">PLACE AN ORDER</h3>
+            <h2>Let's create something beautiful</h2>
+            <p>Leave your details and our florist will contact you within 15 minutes.</p>
+        </div>
+
+        <form class="order-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="tel" pattern="[\+0-9]+" oninput="this.value = this.value.replace(/[^0-9+]/g, '').replace(/(?!^)\+/g, '')" placeholder="Phone Number" required>
+            <textarea name="message" rows="3" placeholder="Bouquet preferences or delivery date (optional)"></textarea>
+            <button type="submit">SEND REQUEST</button>
+        </form>
+    </section>
+    <section class="footer">
+        <h4>
+            OB.
+        </h4>
+        <div class="info">
+            <p>
+                Miami, FL
+            </p>
+            <p>
+                Contact
+            </p>
+        </div>
+    </section>   
+
+    <div class="modal" id="modalCookies">
+        <div class="modal-content cookie-box">
+            <span class="modal-close">&times;</span>
+            <h3>We use cookies 🍪</h3>
+            <p>We use cookies to improve your browsing experience and remember your floral preferences.</p>
+            <div class="cookie-btns">
+                <button id="acceptCookies">ACCEPT</button>
+                <button class="btn-outline modal-close-btn">DECLINE</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modalSuccess">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Request Sent!</h2>
+            <p>Thank you! Our florist will contact you within 15 minutes.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
